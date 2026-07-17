@@ -1,0 +1,5 @@
+logs/
+*.log
+auth_data
+__pycache__/
+*.pyc

@@ -1,0 +1,1531 @@
+{
+  "v6": [
+    {
+      "step": 0,
+      "total": 800,
+      "loss": 0.439,
+      "reward": 0.05,
+      "acr": 0.0,
+      "trained": 1
+    },
+    {
+      "step": 10,
+      "total": 800,
+      "loss": 0.2119,
+      "reward": 0.146,
+      "acr": 0.1,
+      "trained": 10
+    },
+    {
+      "step": 20,
+      "total": 800,
+      "loss": 0.3447,
+      "reward": 0.246,
+      "acr": 0.0,
+      "trained": 20
+    },
+    {
+      "step": 30,
+      "total": 800,
+      "loss": 0.343,
+      "reward": 0.184,
+      "acr": 0.1,
+      "trained": 29
+    },
+    {
+      "step": 40,
+      "total": 800,
+      "loss": 0.1724,
+      "reward": 0.161,
+      "acr": 0.1,
+      "trained": 38
+    },
+    {
+      "step": 50,
+      "total": 800,
+      "loss": 0.4658,
+      "reward": 0.185,
+      "acr": 0.0,
+      "trained": 48
+    },
+    {
+      "step": 60,
+      "total": 800,
+      "loss": 0.4155,
+      "reward": 0.085,
+      "acr": 0.4,
+      "trained": 54
+    },
+    {
+      "step": 80,
+      "total": 800,
+      "loss": 0.2914,
+      "reward": 0.16,
+      "acr": 0.2,
+      "trained": 71
+    },
+    {
+      "step": 90,
+      "total": 800,
+      "loss": 0.1237,
+      "reward": 0.181,
+      "acr": 0.0,
+      "trained": 81
+    },
+    {
+      "step": 100,
+      "total": 800,
+      "loss": 0.4106,
+      "reward": 0.173,
+      "acr": 0.1,
+      "trained": 90
+    },
+    {
+      "step": 110,
+      "total": 800,
+      "loss": 0.46,
+      "reward": 0.085,
+      "acr": 0.4,
+      "trained": 96
+    },
+    {
+      "step": 120,
+      "total": 800,
+      "loss": 0.1715,
+      "reward": 0.18,
+      "acr": 0.1,
+      "trained": 105
+    },
+    {
+      "step": 140,
+      "total": 800,
+      "loss": 0.1207,
+      "reward": 0.185,
+      "acr": 0.1,
+      "trained": 122
+    },
+    {
+      "step": 150,
+      "total": 800,
+      "loss": 0.4619,
+      "reward": 0.119,
+      "acr": 0.0,
+      "trained": 132
+    },
+    {
+      "step": 160,
+      "total": 800,
+      "loss": -0.1205,
+      "reward": 0.213,
+      "acr": 0.0,
+      "trained": 142
+    },
+    {
+      "step": 170,
+      "total": 800,
+      "loss": 0.3169,
+      "reward": 0.115,
+      "acr": 0.1,
+      "trained": 151
+    },
+    {
+      "step": 180,
+      "total": 800,
+      "loss": 0.3402,
+      "reward": 0.21,
+      "acr": 0.2,
+      "trained": 159
+    },
+    {
+      "step": 190,
+      "total": 800,
+      "loss": 0.3662,
+      "reward": 0.143,
+      "acr": 0.0,
+      "trained": 169
+    },
+    {
+      "step": 200,
+      "total": 800,
+      "loss": 0.4575,
+      "reward": 0.163,
+      "acr": 0.1,
+      "trained": 178
+    },
+    {
+      "step": 220,
+      "total": 800,
+      "loss": 0.3176,
+      "reward": 0.143,
+      "acr": 0.3,
+      "trained": 194
+    },
+    {
+      "step": 230,
+      "total": 800,
+      "loss": 0.3882,
+      "reward": 0.135,
+      "acr": 0.0,
+      "trained": 204
+    },
+    {
+      "step": 240,
+      "total": 800,
+      "loss": -0.1195,
+      "reward": 0.235,
+      "acr": 0.1,
+      "trained": 213
+    },
+    {
+      "step": 250,
+      "total": 800,
+      "loss": 0.1484,
+      "reward": 0.148,
+      "acr": 0.0,
+      "trained": 223
+    }
+  ],
+  "v7": [
+    {
+      "step": 0,
+      "total": 800,
+      "loss": 0.0226,
+      "reward": 0.144,
+      "acr": 0.0,
+      "std": 0.2259,
+      "trained": 1
+    },
+    {
+      "step": 10,
+      "total": 800,
+      "loss": 0.0052,
+      "reward": 0.158,
+      "acr": 0.0,
+      "std": 0.3023,
+      "trained": 11
+    },
+    {
+      "step": 20,
+      "total": 800,
+      "loss": 0.0032,
+      "reward": 0.183,
+      "acr": 0.1,
+      "std": 0.0916,
+      "trained": 20
+    },
+    {
+      "step": 30,
+      "total": 800,
+      "loss": 0.0043,
+      "reward": 0.191,
+      "acr": 0.0,
+      "std": 0.0753,
+      "trained": 30
+    },
+    {
+      "step": 40,
+      "total": 800,
+      "loss": 0.0118,
+      "reward": 0.146,
+      "acr": 0.0,
+      "std": 0.2875,
+      "trained": 40
+    },
+    {
+      "step": 50,
+      "total": 800,
+      "loss": 0.003,
+      "reward": 0.204,
+      "acr": 0.0,
+      "std": 0.2232,
+      "trained": 50
+    },
+    {
+      "step": 60,
+      "total": 800,
+      "loss": 0.0027,
+      "reward": 0.135,
+      "acr": 0.0,
+      "std": 0.0744,
+      "trained": 60
+    },
+    {
+      "step": 70,
+      "total": 800,
+      "loss": 0.0072,
+      "reward": 0.112,
+      "acr": 0.0,
+      "std": 0.1148,
+      "trained": 70
+    },
+    {
+      "step": 80,
+      "total": 800,
+      "loss": 0.0145,
+      "reward": 0.17,
+      "acr": 0.0,
+      "std": 0.1283,
+      "trained": 80
+    },
+    {
+      "step": 90,
+      "total": 800,
+      "loss": 0.0029,
+      "reward": 0.206,
+      "acr": 0.0,
+      "std": 0.3421,
+      "trained": 90
+    }
+  ],
+  "v8": [
+    {
+      "step": 0,
+      "total": 800,
+      "loss": 0.0022,
+      "reward": 0.552,
+      "acr": 0.0,
+      "std": 0.086,
+      "trained": 1
+    },
+    {
+      "step": 1,
+      "total": 800,
+      "loss": -0.0024,
+      "reward": 0.471,
+      "std": 0.0244
+    },
+    {
+      "step": 2,
+      "total": 800,
+      "loss": 0.001,
+      "reward": 0.435,
+      "std": 0.0484
+    },
+    {
+      "step": 3,
+      "total": 800,
+      "loss": 0.0029,
+      "reward": 0.437,
+      "std": 0.0409
+    },
+    {
+      "step": 4,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.505,
+      "std": 0.0258
+    },
+    {
+      "step": 5,
+      "total": 800,
+      "loss": -0.0005,
+      "reward": 0.48,
+      "acr": 0.0,
+      "std": 0.0414,
+      "trained": 6
+    },
+    {
+      "step": 10,
+      "total": 800,
+      "loss": 0.0049,
+      "reward": 0.455,
+      "acr": 0.0,
+      "std": 0.0583,
+      "trained": 11
+    },
+    {
+      "step": 15,
+      "total": 800,
+      "loss": -0.0005,
+      "reward": 0.453,
+      "acr": 0.0,
+      "std": 0.0786,
+      "trained": 16
+    },
+    {
+      "step": 20,
+      "total": 800,
+      "loss": 0.0054,
+      "reward": 0.463,
+      "acr": 0.0,
+      "std": 0.0949,
+      "trained": 21
+    },
+    {
+      "step": 25,
+      "total": 800,
+      "loss": -0.0004,
+      "reward": 0.448,
+      "acr": 0.0,
+      "std": 0.0502,
+      "trained": 26
+    },
+    {
+      "step": 30,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.451,
+      "acr": 0.0,
+      "std": 0.0817,
+      "trained": 31
+    },
+    {
+      "step": 35,
+      "total": 800,
+      "loss": -0.001,
+      "reward": 0.459,
+      "acr": 0.0,
+      "std": 0.0359,
+      "trained": 36
+    },
+    {
+      "step": 40,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.451,
+      "acr": 0.0,
+      "std": 0.0205,
+      "trained": 41
+    },
+    {
+      "step": 45,
+      "total": 800,
+      "loss": -0.0012,
+      "reward": 0.471,
+      "acr": 0.0,
+      "std": 0.0628,
+      "trained": 46
+    },
+    {
+      "step": 50,
+      "total": 800,
+      "loss": 0.0005,
+      "reward": 0.469,
+      "acr": 0.0,
+      "std": 0.0585,
+      "trained": 51
+    },
+    {
+      "step": 55,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.455,
+      "acr": 0.0,
+      "std": 0.0373,
+      "trained": 56
+    },
+    {
+      "step": 60,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.464,
+      "acr": 0.0,
+      "std": 0.0722,
+      "trained": 61
+    },
+    {
+      "step": 65,
+      "total": 800,
+      "loss": 0.0073,
+      "reward": 0.475,
+      "acr": 0.0,
+      "std": 0.0458,
+      "trained": 66
+    },
+    {
+      "step": 70,
+      "total": 800,
+      "loss": 0.0034,
+      "reward": 0.463,
+      "acr": 0.0,
+      "std": 0.0772,
+      "trained": 71
+    },
+    {
+      "step": 75,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.458,
+      "acr": 0.0,
+      "std": 0.0157,
+      "trained": 76
+    },
+    {
+      "step": 80,
+      "total": 800,
+      "loss": 0.0001,
+      "reward": 0.464,
+      "acr": 0.0,
+      "std": 0.0538,
+      "trained": 81
+    },
+    {
+      "step": 85,
+      "total": 800,
+      "loss": -0.002,
+      "reward": 0.461,
+      "acr": 0.1,
+      "std": 0.0336,
+      "trained": 85
+    },
+    {
+      "step": 90,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.457,
+      "acr": 0.1,
+      "std": 0.0121,
+      "trained": 90
+    },
+    {
+      "step": 95,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.453,
+      "acr": 0.0,
+      "std": 0.034,
+      "trained": 95
+    },
+    {
+      "step": 100,
+      "total": 800,
+      "loss": -0.0004,
+      "reward": 0.466,
+      "acr": 0.0,
+      "std": 0.0537,
+      "trained": 100
+    },
+    {
+      "step": 105,
+      "total": 800,
+      "loss": -0.0002,
+      "reward": 0.482,
+      "acr": 0.0,
+      "std": 0.025,
+      "trained": 105
+    },
+    {
+      "step": 110,
+      "total": 800,
+      "loss": -0.0013,
+      "reward": 0.483,
+      "acr": 0.0,
+      "std": 0.0743,
+      "trained": 110
+    },
+    {
+      "step": 115,
+      "total": 800,
+      "loss": 0.0034,
+      "reward": 0.483,
+      "acr": 0.0,
+      "std": 0.0265,
+      "trained": 115
+    },
+    {
+      "step": 120,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.461,
+      "acr": 0.0,
+      "std": 0.0424,
+      "trained": 120
+    },
+    {
+      "step": 125,
+      "total": 800,
+      "loss": 0.0007,
+      "reward": 0.435,
+      "acr": 0.0,
+      "std": 0.1031,
+      "trained": 125
+    },
+    {
+      "step": 130,
+      "total": 800,
+      "loss": 0.0012,
+      "reward": 0.444,
+      "acr": 0.0,
+      "std": 0.037,
+      "trained": 130
+    },
+    {
+      "step": 135,
+      "total": 800,
+      "loss": 0.0012,
+      "reward": 0.464,
+      "acr": 0.0,
+      "std": 0.0526,
+      "trained": 135
+    },
+    {
+      "step": 140,
+      "total": 800,
+      "loss": -0.0012,
+      "reward": 0.472,
+      "acr": 0.0,
+      "std": 0.0413,
+      "trained": 140
+    },
+    {
+      "step": 145,
+      "total": 800,
+      "loss": -0.0005,
+      "reward": 0.477,
+      "acr": 0.0,
+      "std": 0.1138,
+      "trained": 145
+    },
+    {
+      "step": 150,
+      "total": 800,
+      "loss": -0.002,
+      "reward": 0.486,
+      "acr": 0.0,
+      "std": 0.0574,
+      "trained": 150
+    },
+    {
+      "step": 155,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.489,
+      "acr": 0.0,
+      "std": 0.033,
+      "trained": 155
+    },
+    {
+      "step": 160,
+      "total": 800,
+      "loss": 0.0044,
+      "reward": 0.468,
+      "acr": 0.0,
+      "std": 0.0217,
+      "trained": 160
+    },
+    {
+      "step": 165,
+      "total": 800,
+      "loss": -0.001,
+      "reward": 0.45,
+      "acr": 0.0,
+      "std": 0.0383,
+      "trained": 165
+    },
+    {
+      "step": 170,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.462,
+      "acr": 0.0,
+      "std": 0.0468,
+      "trained": 170
+    },
+    {
+      "step": 175,
+      "total": 800,
+      "loss": -0.001,
+      "reward": 0.481,
+      "acr": 0.0,
+      "std": 0.0686,
+      "trained": 175
+    },
+    {
+      "step": 180,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.468,
+      "acr": 0.0,
+      "std": 0.0489,
+      "trained": 180
+    },
+    {
+      "step": 185,
+      "total": 800,
+      "loss": 0.0032,
+      "reward": 0.438,
+      "acr": 0.0,
+      "std": 0.0501,
+      "trained": 185
+    },
+    {
+      "step": 190,
+      "total": 800,
+      "loss": -0.0005,
+      "reward": 0.449,
+      "acr": 0.0,
+      "std": 0.0344,
+      "trained": 190
+    },
+    {
+      "step": 195,
+      "total": 800,
+      "loss": -0.001,
+      "reward": 0.47,
+      "acr": 0.0,
+      "std": 0.0691,
+      "trained": 195
+    },
+    {
+      "step": 200,
+      "total": 800,
+      "loss": -0.0059,
+      "reward": 0.456,
+      "acr": 0.0,
+      "std": 0.0109,
+      "trained": 200
+    },
+    {
+      "step": 205,
+      "total": 800,
+      "loss": 0.0002,
+      "reward": 0.446,
+      "acr": 0.0,
+      "std": 0.0503,
+      "trained": 205
+    },
+    {
+      "step": 210,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.46,
+      "acr": 0.0,
+      "std": 0.0756,
+      "trained": 210
+    },
+    {
+      "step": 215,
+      "total": 800,
+      "loss": -0.0034,
+      "reward": 0.467,
+      "acr": 0.0,
+      "std": 0.0559,
+      "trained": 215
+    },
+    {
+      "step": 220,
+      "total": 800,
+      "loss": -0.0037,
+      "reward": 0.47,
+      "acr": 0.0,
+      "std": 0.073,
+      "trained": 220
+    },
+    {
+      "step": 225,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.475,
+      "acr": 0.0,
+      "std": 0.081,
+      "trained": 225
+    },
+    {
+      "step": 230,
+      "total": 800,
+      "loss": 0.0049,
+      "reward": 0.473,
+      "acr": 0.0,
+      "std": 0.083,
+      "trained": 230
+    },
+    {
+      "step": 235,
+      "total": 800,
+      "loss": 0.0015,
+      "reward": 0.463,
+      "acr": 0.0,
+      "std": 0.0433,
+      "trained": 235
+    },
+    {
+      "step": 240,
+      "total": 800,
+      "loss": 0.001,
+      "reward": 0.483,
+      "acr": 0.0,
+      "std": 0.0408,
+      "trained": 240
+    },
+    {
+      "step": 245,
+      "total": 800,
+      "loss": 0.001,
+      "reward": 0.486,
+      "acr": 0.0,
+      "std": 0.1026,
+      "trained": 245
+    },
+    {
+      "step": 250,
+      "total": 800,
+      "loss": -0.0013,
+      "reward": 0.465,
+      "acr": 0.0,
+      "std": 0.0478,
+      "trained": 250
+    },
+    {
+      "step": 255,
+      "total": 800,
+      "loss": 0.0006,
+      "reward": 0.461,
+      "acr": 0.0,
+      "std": 0.0249,
+      "trained": 255
+    },
+    {
+      "step": 260,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.459,
+      "acr": 0.0,
+      "std": 0.0441,
+      "trained": 260
+    },
+    {
+      "step": 265,
+      "total": 800,
+      "loss": -0.0019,
+      "reward": 0.459,
+      "acr": 0.0,
+      "std": 0.0183,
+      "trained": 265
+    },
+    {
+      "step": 270,
+      "total": 800,
+      "loss": 0.0015,
+      "reward": 0.445,
+      "acr": 0.0,
+      "std": 0.0504,
+      "trained": 270
+    },
+    {
+      "step": 275,
+      "total": 800,
+      "loss": 0.0009,
+      "reward": 0.457,
+      "acr": 0.0,
+      "std": 0.0454,
+      "trained": 275
+    },
+    {
+      "step": 280,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.473,
+      "acr": 0.0,
+      "std": 0.0756,
+      "trained": 280
+    },
+    {
+      "step": 285,
+      "total": 800,
+      "loss": 0.0049,
+      "reward": 0.463,
+      "acr": 0.0,
+      "std": 0.0159,
+      "trained": 285
+    },
+    {
+      "step": 290,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.449,
+      "acr": 0.0,
+      "std": 0.0554,
+      "trained": 290
+    },
+    {
+      "step": 295,
+      "total": 800,
+      "loss": -0.002,
+      "reward": 0.434,
+      "acr": 0.0,
+      "std": 0.0936,
+      "trained": 295
+    },
+    {
+      "step": 300,
+      "total": 800,
+      "loss": -0.002,
+      "reward": 0.441,
+      "acr": 0.0,
+      "std": 0.0491,
+      "trained": 300
+    },
+    {
+      "step": 305,
+      "total": 800,
+      "loss": 0.0007,
+      "reward": 0.448,
+      "acr": 0.0,
+      "std": 0.0544,
+      "trained": 305
+    },
+    {
+      "step": 310,
+      "total": 800,
+      "loss": 0.0018,
+      "reward": 0.453,
+      "acr": 0.0,
+      "std": 0.0289,
+      "trained": 310
+    },
+    {
+      "step": 315,
+      "total": 800,
+      "loss": -0.002,
+      "reward": 0.469,
+      "acr": 0.0,
+      "std": 0.0313,
+      "trained": 315
+    },
+    {
+      "step": 320,
+      "total": 800,
+      "loss": 0.0032,
+      "reward": 0.484,
+      "acr": 0.0,
+      "std": 0.0448,
+      "trained": 320
+    },
+    {
+      "step": 325,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.469,
+      "acr": 0.0,
+      "std": 0.0613,
+      "trained": 325
+    },
+    {
+      "step": 330,
+      "total": 800,
+      "loss": 0.0017,
+      "reward": 0.437,
+      "acr": 0.0,
+      "std": 0.0222,
+      "trained": 330
+    },
+    {
+      "step": 335,
+      "total": 800,
+      "loss": 0.0049,
+      "reward": 0.443,
+      "acr": 0.0,
+      "std": 0.0424,
+      "trained": 335
+    },
+    {
+      "step": 340,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.471,
+      "acr": 0.0,
+      "std": 0.0167,
+      "trained": 340
+    },
+    {
+      "step": 345,
+      "total": 800,
+      "loss": 0.0034,
+      "reward": 0.47,
+      "acr": 0.0,
+      "std": 0.0613,
+      "trained": 345
+    },
+    {
+      "step": 350,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.46,
+      "acr": 0.0,
+      "std": 0.0561,
+      "trained": 350
+    },
+    {
+      "step": 355,
+      "total": 800,
+      "loss": -0.0022,
+      "reward": 0.47,
+      "acr": 0.0,
+      "std": 0.0624,
+      "trained": 355
+    },
+    {
+      "step": 360,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.469,
+      "acr": 0.0,
+      "std": 0.0681,
+      "trained": 360
+    },
+    {
+      "step": 365,
+      "total": 800,
+      "loss": 0.0016,
+      "reward": 0.454,
+      "acr": 0.0,
+      "std": 0.0399,
+      "trained": 365
+    },
+    {
+      "step": 370,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.434,
+      "acr": 0.0,
+      "std": 0.0612,
+      "trained": 370
+    },
+    {
+      "step": 375,
+      "total": 800,
+      "loss": 0.0032,
+      "reward": 0.461,
+      "acr": 0.0,
+      "std": 0.0305,
+      "trained": 375
+    },
+    {
+      "step": 380,
+      "total": 800,
+      "loss": 0.0029,
+      "reward": 0.484,
+      "acr": 0.0,
+      "std": 0.0285,
+      "trained": 380
+    },
+    {
+      "step": 385,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.464,
+      "acr": 0.0,
+      "std": 0.0596,
+      "trained": 385
+    },
+    {
+      "step": 390,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.463,
+      "acr": 0.0,
+      "std": 0.0307,
+      "trained": 390
+    },
+    {
+      "step": 395,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.472,
+      "acr": 0.0,
+      "std": 0.0286,
+      "trained": 395
+    },
+    {
+      "step": 400,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.457,
+      "acr": 0.0,
+      "std": 0.0072,
+      "trained": 400
+    }
+  ],
+  "v9": [
+    {
+      "step": 0,
+      "total": 800,
+      "loss": -0.0002,
+      "reward": 0.648,
+      "acr": 0.0,
+      "std": 0.0795,
+      "trained": 1,
+      "entropy": 1.611,
+      "kl": 0.0019,
+      "clip": 1.0,
+      "best": 0.745,
+      "kw": 0.356
+    },
+    {
+      "step": 10,
+      "total": 800,
+      "loss": -0.0012,
+      "reward": 0.591,
+      "acr": 0.0,
+      "std": 0.0943,
+      "trained": 11,
+      "entropy": 1.535,
+      "kl": 0.0016,
+      "clip": 1.0,
+      "best": 0.795,
+      "kw": 0.238
+    },
+    {
+      "step": 20,
+      "total": 800,
+      "loss": 0.001,
+      "reward": 0.619,
+      "acr": 0.0,
+      "std": 0.0489,
+      "trained": 21,
+      "entropy": 1.526,
+      "kl": 0.0023,
+      "clip": 1.0,
+      "best": 0.645,
+      "kw": 0.3
+    },
+    {
+      "step": 30,
+      "total": 800,
+      "loss": -0.0002,
+      "reward": 0.577,
+      "acr": 0.0,
+      "std": 0.0749,
+      "trained": 31,
+      "entropy": 1.737,
+      "kl": 0.0022,
+      "clip": 1.0,
+      "best": 0.745,
+      "kw": 0.214
+    },
+    {
+      "step": 40,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.562,
+      "acr": 0.0,
+      "std": 0.0865,
+      "trained": 41,
+      "entropy": 1.308,
+      "kl": 0.0018,
+      "clip": 1.0,
+      "best": 0.77,
+      "kw": 0.183
+    },
+    {
+      "step": 50,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.598,
+      "acr": 0.0,
+      "std": 0.0784,
+      "trained": 51,
+      "entropy": 1.645,
+      "kl": 0.0022,
+      "clip": 1.0,
+      "best": 0.695,
+      "kw": 0.256
+    },
+    {
+      "step": 60,
+      "total": 800,
+      "loss": -0.0002,
+      "reward": 0.605,
+      "acr": 0.0,
+      "std": 0.0597,
+      "trained": 61,
+      "entropy": 1.71,
+      "kl": 0.0023,
+      "clip": 1.0,
+      "best": 0.67,
+      "kw": 0.269
+    },
+    {
+      "step": 70,
+      "total": 800,
+      "loss": -0.0012,
+      "reward": 0.584,
+      "acr": 0.0,
+      "std": 0.0297,
+      "trained": 71,
+      "entropy": 1.586,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.229
+    },
+    {
+      "step": 80,
+      "total": 800,
+      "loss": -0.0036,
+      "reward": 0.567,
+      "acr": 0.0,
+      "std": 0.0493,
+      "trained": 81,
+      "entropy": 1.932,
+      "kl": 0.0055,
+      "clip": 1.0,
+      "best": 0.645,
+      "kw": 0.192
+    },
+    {
+      "step": 90,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.593,
+      "acr": 0.0,
+      "std": 0.0626,
+      "trained": 91,
+      "entropy": 1.516,
+      "kl": 0.0025,
+      "clip": 1.0,
+      "best": 0.72,
+      "kw": 0.251
+    },
+    {
+      "step": 100,
+      "total": 800,
+      "loss": -0.0013,
+      "reward": 0.576,
+      "acr": 0.0,
+      "std": 0.0853,
+      "trained": 101,
+      "entropy": 1.399,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.795,
+      "kw": 0.214
+    },
+    {
+      "step": 110,
+      "total": 800,
+      "loss": -0.0024,
+      "reward": 0.606,
+      "acr": 0.0,
+      "std": 0.053,
+      "trained": 111,
+      "entropy": 1.503,
+      "kl": 0.0038,
+      "clip": 1.0,
+      "best": 0.67,
+      "kw": 0.269
+    },
+    {
+      "step": 120,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.559,
+      "acr": 0.0,
+      "std": 0.0558,
+      "trained": 121,
+      "entropy": 1.538,
+      "kl": 0.0035,
+      "clip": 1.0,
+      "best": 0.72,
+      "kw": 0.175
+    },
+    {
+      "step": 130,
+      "total": 800,
+      "loss": -0.0034,
+      "reward": 0.568,
+      "acr": 0.0,
+      "std": 0.0296,
+      "trained": 131,
+      "entropy": 1.806,
+      "kl": 0.0031,
+      "clip": 1.0,
+      "best": 0.575,
+      "kw": 0.196
+    },
+    {
+      "step": 140,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.577,
+      "acr": 0.0,
+      "std": 0.0401,
+      "trained": 141,
+      "entropy": 1.729,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.214
+    },
+    {
+      "step": 150,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.574,
+      "acr": 0.0,
+      "std": 0.0411,
+      "trained": 151,
+      "entropy": 1.454,
+      "kl": 0.0022,
+      "clip": 1.0,
+      "best": 0.695,
+      "kw": 0.207
+    },
+    {
+      "step": 160,
+      "total": 800,
+      "loss": -0.0004,
+      "reward": 0.567,
+      "acr": 0.0,
+      "std": 0.0463,
+      "trained": 161,
+      "entropy": 1.698,
+      "kl": 0.0027,
+      "clip": 0.77,
+      "best": 0.77,
+      "kw": 0.198
+    },
+    {
+      "step": 170,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.608,
+      "acr": 0.0,
+      "std": 0.1022,
+      "trained": 171,
+      "entropy": 1.396,
+      "kl": 0.0041,
+      "clip": 1.0,
+      "best": 0.82,
+      "kw": 0.274
+    },
+    {
+      "step": 180,
+      "total": 800,
+      "loss": 0.0004,
+      "reward": 0.603,
+      "acr": 0.0,
+      "std": 0.0376,
+      "trained": 181,
+      "entropy": 1.789,
+      "kl": 0.0028,
+      "clip": 1.0,
+      "best": 0.695,
+      "kw": 0.265
+    },
+    {
+      "step": 190,
+      "total": 800,
+      "loss": 0.0004,
+      "reward": 0.572,
+      "acr": 0.0,
+      "std": 0.0421,
+      "trained": 191,
+      "entropy": 1.516,
+      "kl": 0.0028,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.207
+    },
+    {
+      "step": 200,
+      "total": 800,
+      "loss": -0.0009,
+      "reward": 0.592,
+      "acr": 0.0,
+      "std": 0.0376,
+      "trained": 201,
+      "entropy": 1.604,
+      "kl": 0.0038,
+      "clip": 1.0,
+      "best": 0.67,
+      "kw": 0.243
+    },
+    {
+      "step": 70,
+      "total": 800,
+      "loss": -0.0012,
+      "reward": 0.584,
+      "acr": 0.0,
+      "std": 0.0297,
+      "trained": 71,
+      "entropy": 1.586,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.229
+    },
+    {
+      "step": 80,
+      "total": 800,
+      "loss": -0.0036,
+      "reward": 0.567,
+      "acr": 0.0,
+      "std": 0.0493,
+      "trained": 81,
+      "entropy": 1.932,
+      "kl": 0.0055,
+      "clip": 1.0,
+      "best": 0.645,
+      "kw": 0.192
+    },
+    {
+      "step": 90,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.593,
+      "acr": 0.0,
+      "std": 0.0626,
+      "trained": 91,
+      "entropy": 1.516,
+      "kl": 0.0025,
+      "clip": 1.0,
+      "best": 0.72,
+      "kw": 0.251
+    },
+    {
+      "step": 100,
+      "total": 800,
+      "loss": -0.0013,
+      "reward": 0.576,
+      "acr": 0.0,
+      "std": 0.0853,
+      "trained": 101,
+      "entropy": 1.399,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.795,
+      "kw": 0.214
+    },
+    {
+      "step": 110,
+      "total": 800,
+      "loss": -0.0024,
+      "reward": 0.606,
+      "acr": 0.0,
+      "std": 0.053,
+      "trained": 111,
+      "entropy": 1.503,
+      "kl": 0.0038,
+      "clip": 1.0,
+      "best": 0.67,
+      "kw": 0.269
+    },
+    {
+      "step": 120,
+      "total": 800,
+      "loss": -0.0007,
+      "reward": 0.559,
+      "acr": 0.0,
+      "std": 0.0558,
+      "trained": 121,
+      "entropy": 1.538,
+      "kl": 0.0035,
+      "clip": 1.0,
+      "best": 0.72,
+      "kw": 0.175
+    },
+    {
+      "step": 130,
+      "total": 800,
+      "loss": -0.0034,
+      "reward": 0.568,
+      "acr": 0.0,
+      "std": 0.0296,
+      "trained": 131,
+      "entropy": 1.806,
+      "kl": 0.0031,
+      "clip": 1.0,
+      "best": 0.575,
+      "kw": 0.196
+    },
+    {
+      "step": 140,
+      "total": 800,
+      "loss": 0.0,
+      "reward": 0.577,
+      "acr": 0.0,
+      "std": 0.0401,
+      "trained": 141,
+      "entropy": 1.729,
+      "kl": 0.0032,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.214
+    },
+    {
+      "step": 150,
+      "total": 800,
+      "loss": -0.0015,
+      "reward": 0.574,
+      "acr": 0.0,
+      "std": 0.0411,
+      "trained": 151,
+      "entropy": 1.454,
+      "kl": 0.0022,
+      "clip": 1.0,
+      "best": 0.695,
+      "kw": 0.207
+    },
+    {
+      "step": 160,
+      "total": 800,
+      "loss": -0.0004,
+      "reward": 0.567,
+      "acr": 0.0,
+      "std": 0.0463,
+      "trained": 161,
+      "entropy": 1.698,
+      "kl": 0.0027,
+      "clip": 0.77,
+      "best": 0.77,
+      "kw": 0.198
+    },
+    {
+      "step": 170,
+      "total": 800,
+      "loss": 0.002,
+      "reward": 0.608,
+      "acr": 0.0,
+      "std": 0.1022,
+      "trained": 171,
+      "entropy": 1.396,
+      "kl": 0.0041,
+      "clip": 1.0,
+      "best": 0.82,
+      "kw": 0.274
+    },
+    {
+      "step": 180,
+      "total": 800,
+      "loss": 0.0004,
+      "reward": 0.603,
+      "acr": 0.0,
+      "std": 0.0376,
+      "trained": 181,
+      "entropy": 1.789,
+      "kl": 0.0028,
+      "clip": 1.0,
+      "best": 0.695,
+      "kw": 0.265
+    },
+    {
+      "step": 190,
+      "total": 800,
+      "loss": 0.0004,
+      "reward": 0.572,
+      "acr": 0.0,
+      "std": 0.0421,
+      "trained": 191,
+      "entropy": 1.516,
+      "kl": 0.0028,
+      "clip": 1.0,
+      "best": 0.595,
+      "kw": 0.207
+    },
+    {
+      "step": 200,
+      "total": 800,
+      "loss": -0.0009,
+      "reward": 0.592,
+      "acr": 0.0,
+      "std": 0.0376,
+      "trained": 201,
+      "entropy": 1.604,
+      "kl": 0.0038,
+      "clip": 1.0,
+      "best": 0.67,
+      "kw": 0.243
+    }
+  ]
+}
