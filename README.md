@@ -80,7 +80,85 @@ GRPO (Group Relative Policy Optimization) пост-тренинг модели Q
 - `report_data.json` — метрики обучения всех версий
 - `test_50q_results.json`, `test_50q_hard_results.json` — сырые результаты тестов
 
-## Инфраструктура
+## Доменный субагент для Claude Code
+
+По результатам сравнительного тестирования субагент-эксперт использует **обе модели как инструменты**. Конфигурация — в файлах репозитория.
+
+### Архитектура
+
+```
+Основной агент (Claude Code)
+   │  делегирует доменный ML/AI-вопрос
+   ▼
+Субагент domain-expert (этот репозиторий)
+   │  выбирает модель под тип вопроса
+   ├── ask_expert_v10.sh → v10 GRPO (порт 8082)
+   └── ask_expert_v1.sh  → v1 SFT  (порт 8081)
+```
+
+### Стратегия маршрутизации
+
+| Тип вопроса | Модель | Почему |
+|-------------|--------|--------|
+| Базовый/частотный термин | **v10** | +6 п.п., быстрее, структурнее |
+| Редкий/специализированный | **v1** | +4 п.п., меньше forgetting |
+| Критически важный | **обе** | Кросс-проверка: v10 → v1 |
+| v10 ответил пусто | **v1** | Переспрос |
+
+### Установка в Claude Code
+
+```bash
+# 1. Скопировать профиль субагента
+cp domain_expert_agent.md ~/.claude/agents/domain-expert.md
+
+# 2. Скопировать скрипты-врапперы
+cp ask_expert_v1.sh ask_expert_v10.sh ~/bin/
+chmod +x ~/bin/ask_expert_v1.sh ~/bin/ask_expert_v10.sh
+
+# 3. Убедиться, что ask_expert.sh доступен
+which ask_expert.sh  # должен быть в ~/bin/
+
+# 4. Запустить серверы моделей
+llama-server -m model-Q4_K_M.gguf -ngl 99 -c 4096 --jinja \
+  --host 127.0.0.1 --port 8081 --api-key local-key &
+
+llama-server -m qwen35-4b-ariadna-grpo-v10.Q4_K_M.gguf \
+  -ngl 99 -c 4096 --jinja --host 127.0.0.1 --port 8082 --api-key local-key &
+```
+
+### Пример использования
+
+В основном агенте (Claude Code) делегирование происходит автоматически — достаточно спросить о ML/AI-термине:
+
+```
+Пользователь: «Что такое catastrophic forgetting в контексте GRPO-посттренинга?»
+
+→ Основной агент определяет: доменный ML/AI-вопрос
+→ Делегирует субагенту domain-expert
+→ Субагент: «редкий термин» → запрос к v1 через ask_expert_v1.sh
+→ Ответ: [эксперт-v1] Catastrophic forgetting — это феномен, при котором
+   GRPO-дообучение ухудшает знание редких паттернов из-за того, что
+   group-relative advantage смещает policy в сторону частотных ответов.
+```
+
+Для критичных вопросов субагент опрашивает обе модели и сравнивает ответы:
+
+```
+Пользователь: «GRM предотвращает ли деградацию при GRPO?»
+
+→ Субагент: «критичный вопрос» → v10 + v1
+→ [эксперт-v10]: GRM stabilizes reward signal
+→ [эксперт-v1]: GRM is a reward model, not a memory mechanism
+→ [вывод]: модели согласны — GRM stabilizes reward but does NOT prevent forgetting.
+   Предыдущий вывод про «GRM предотвращает деградацию» был неточен.
+```
+
+### Файлы конфигурации
+
+- `domain_expert_agent.md` — профиль субагента с протоколом и стратегией выбора модели
+- `ask_expert_v1.sh` — враппер для v1 (SFT baseline, порт 8081, 700 токенов)
+- `ask_expert_v10.sh` — враппер для v10 (GRPO, порт 8082, 700 токенов)
+- Требуется `~/bin/ask_expert.sh` — основной скрипт (из репозитория domain-expert-subagent)
 
 - GPU: vast.ai H100 80GB / RTX 4090 24GB
 - Стек: torch 2.5.1+cu124, transformers 5.14, accelerate
